@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:24:25.592Z",
+  "updatedAt": "2026-12-02T17:16:06.288Z",
   "events": [
     {
       "id": "ev-名-ララ-ィ-松坂屋名古屋店-pop-up-store-オープン日-2026年7月15日-2026-07-15-2026-12-31",
@@ -34,7 +34,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/19685/274/19685-274-4c67452ec39ad824c626c57fc9094851-1193x960.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "※会場イメージ 株式会社井田ラボラトリーズ（本部：東京都千代田区、代表取締役社長：井田 仁祥）のメイクアップブランド「キャンメイク」は、 2026年11月20日（金）に新宿マルイ 本館（東京都新宿区）に出店する「PLAZA TOKYO+ 新…",
       "verified": false,
-      "collectedAt": "2026-12-01T10:24:23.054Z",
+      "collectedAt": "2026-12-02T17:16:02.924Z",
       "firstSeen": "2026-11-19"
     },
     {
@@ -52,80 +52,8 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/107950/226/107950-226-61a060364daa3477c06857dfe886c75f-1080x1350.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社DONGRAMY PROJECTが展開する韓国コスメ・スキンケアブランド「ShionLe（ションリ）」は、アーティスト・宮川大聖さんとのタイアップ企画として、コラボセット「宮川大聖 ’S PICK」を販売いたします。 本セットをご購…",
       "verified": false,
-      "collectedAt": "2026-12-01T10:24:23.376Z",
+      "collectedAt": "2026-12-02T17:16:03.383Z",
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "ev-ジェイアール名古屋タカシマヤ-3階-イベントスポット-最終日は午後7時閉場-限定購入-2026-11-25-2026-12-01",
-      "title": "【ゲラン】ジェイアール名古屋タカシマヤにてホリデーギフトが揃うイベントを開催",
-      "brand": "ゲラン株式会社",
-      "prefecture": "愛知県",
-      "venue": "ジェイアール名古屋タカシマヤ 3階 イベントスポット ※最終日は午後7時閉場 ■限定購入",
-      "lat": 35.18,
-      "lng": 136.91,
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-01",
-      "url": "https://prtimes.jp/main/html/rd/p/000000355.000018096.html",
-      "source": "PR TIMES",
-      "image": "https://prcdn.freetls.fastly.net/release_image/18096/355/18096-355-0ab0a28caffd1d12d18c76924c31cce9-3900x2476.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "11月25日（水）～12月1日（火）の期間中、ジェイアール名古屋タカシマヤにてホリデーギフトが揃うイベントを開催します。今年のホリデーコレクションや新フレグランス〈ルール ブルー〉を含む特別コフレの他、本イベント限定の特典もご用意しています…",
-      "verified": false,
-      "collectedAt": "2026-12-01T10:23:43.227Z",
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "ev-阪急うめだ本店-2階-きれいきれいスタジオ-2026-11-25-2026-12-01",
-      "title": "ツバメの巣の「BI-SU」阪急うめだ本店にてポップアップ開催！",
-      "brand": "エムスタイルジャパン株式会社",
-      "prefecture": "大阪府",
-      "venue": "阪急うめだ本店 2階 きれいきれいスタジオ ■",
-      "lat": 34.69,
-      "lng": 135.52,
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-01",
-      "url": "https://prtimes.jp/main/html/rd/p/000000162.000083751.html",
-      "source": "PR TIMES",
-      "image": "https://prcdn.freetls.fastly.net/release_image/83751/162/83751-162-dc3bcc377ea4e857cfe4197ec1c53f18-1600x1000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "エムスタイルジャパン株式会社（本社：福岡市中央区、代表取締役：稲冨幹也）の天然アナツバメの巣を使用したサステナブルコスメブランド「BI-SU＜ビース＞」は、2026/11/25（水）〜12/1（火）に、阪急うめだ本店 2階 きれいきれいスタ…",
-      "verified": false,
-      "collectedAt": "2026-12-01T10:23:36.411Z",
-      "firstSeen": "2026-11-20"
-    },
-    {
-      "id": "ev-ジェイアール名古屋タカシマヤ-4f-ローズパティオ-ジェイアール名古屋タカシマヤのイベン-2026-11-25-2026-12-01",
-      "title": "韓国発フレグランスブランド「SARANGHAEYO」と日本発フレグランスブランド「imp.（インプ）」が、ジェイアール名古屋タカシマヤ「THE FRAGRANCE PARTY」に期間限定ショップを出店",
-      "brand": "TriDriven株式会社",
-      "prefecture": "愛知県",
-      "venue": "ジェイアール名古屋タカシマヤ 4F ローズパティオ ジェイアール名古屋タカシマヤのイベン",
-      "lat": 35.18,
-      "lng": 136.91,
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-01",
-      "url": "https://prtimes.jp/main/html/rd/p/000000018.000120553.html",
-      "source": "PR TIMES",
-      "image": "https://prcdn.freetls.fastly.net/release_image/120553/18/120553-18-4cd32c5e62021cea77cce2e24b8799a3-3811x2459.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "「SARANGHAEYO（サランヘヨ）」とは 2020年にソウルで創業。創業者のSung Soo Kimは、高級フレグランスを展開するラグジュアリーグループでの16年の経験をもとに、写真と自身が訪れた土地からインスピレーションを受けながら、…",
-      "verified": false,
-      "collectedAt": "2026-12-01T10:23:35.757Z",
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "ev-東京都-2026-11-25-2026-12-01",
-      "title": "サロン発ヘアケアブランド「つるりんちょ。」@cosme TOKYOで自分の髪で試すきっかけになる7日間のポップアップ開催",
-      "brand": "株式会社髪にドラマを",
-      "prefecture": "東京都",
-      "venue": "東京都",
-      "lat": 35.69,
-      "lng": 139.69,
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-01",
-      "url": "https://prtimes.jp/main/html/rd/p/000000020.000168683.html",
-      "source": "PR TIMES",
-      "image": "https://prcdn.freetls.fastly.net/release_image/168683/20/168683-20-0839b3e5f518662dc0836eac4392d733-3825x2550.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "株式会社髪にドラマを（本社：大阪府大阪市阿倍野区、代表取締役：川畑賢太）は、2026年11月25日（水）から12月1日（火）までの7日間、東京・原宿の@cosme TOKYO 2F ポップアップスペースにて、「髪にドラマを。POP-UP S…",
-      "verified": false,
-      "collectedAt": "2026-12-01T10:23:34.430Z",
-      "firstSeen": "2026-11-27"
     },
     {
       "id": "ev-渋谷スクランブルスクエア-ショップ-レストラン-6階-q-2026-11-26-2026-12-02",
@@ -142,8 +70,26 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/175792/6/175792-6-0e692f2ff269861c75a99d36ca54c028-1380x920.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社ジャヨンイン（韓国ソウル特別区、代表取締役社長：イ・ジンミン）が展開する韓国発のナチュラルスキンケアブランド「ISOI（アイソイ）」は11月26日(木)から12月2日(水)まで、SHIBUYA BEAUTY JAM THE WEEK…",
       "verified": false,
-      "collectedAt": "2026-12-01T10:23:38.550Z",
+      "collectedAt": "2026-12-02T17:15:08.332Z",
       "firstSeen": "2026-11-18"
+    },
+    {
+      "id": "ev-東京都-2026-11-26-2026-12-06",
+      "title": "【速報】韓国発ファッションプラットフォーム「W CONCEPT」渋谷POPUPが連日大盛況！88以上のK-ブランドが集結、週末もオープン前から長蛇の列＜12月6日（日）まで開催＞",
+      "brand": "W Concept Korea Co., Ltd.",
+      "prefecture": "東京都",
+      "venue": "東京都",
+      "lat": 35.69,
+      "lng": 139.69,
+      "startDate": "2026-11-26",
+      "endDate": "2026-12-06",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000193747.html",
+      "source": "PR TIMES",
+      "image": "https://prcdn.freetls.fastly.net/release_image/193747/4/193747-4-7b2e0ea90de47a59a3286e7c1bb08d65-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "韓国発のファッション・ライフスタイルプラットフォーム「W CONCEPT（ダブリューコンセプト）」は、2026年11月26日（木）より渋谷・MEDIA DEPARTMENT TOKYOにて開催中のPOPUP STORE『WONDERFUL …",
+      "verified": false,
+      "collectedAt": "2026-12-02T17:14:55.954Z",
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "ev-福島県-2026-11-27-2026-12-13",
@@ -178,7 +124,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/5126/550/5126-550-40e53aecd04b901c9543549780c3afbf-576x406.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社アイスタイル（代表取締役社長：遠藤 宗、以下 アイスタイル）は、本日2026年12月1日（火）12:00から12月3日（木）23:59まで、@cosmeの公式通販「@cosme SHOPPING」、@cosmeのフラッグシップショッ…",
       "verified": true,
-      "collectedAt": "2026-12-01T10:23:48.218Z",
+      "collectedAt": "2026-12-02T17:15:17.518Z",
       "firstSeen": "2026-12-01"
     },
     {
@@ -196,7 +142,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/54399/235/54399-235-3783cbe9b2b13fe531a86ec9a7942468-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "BRANDING PRODUCE COMPANYである株式会社Direct Tech（本社：東京都渋谷区、代表取締役社長：井上 信太郎、以下Direct Tech）は、メイクアップクリエイター“マリリン”との協働プロデュースコスメブランド『…",
       "verified": true,
-      "collectedAt": "2026-12-01T10:23:46.257Z",
+      "collectedAt": "2026-12-02T17:15:16.101Z",
       "firstSeen": "2026-11-14"
     },
     {
@@ -214,7 +160,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/3279/295/3279-295-7d741c31f18f9e42647a95711844bee9-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社ルミネ(本社：東京都渋谷区、代表取締役社長：表輝幸)が運営するルミネ・ニュウマンでは、夏と冬のバーゲンを進化させた「ルミネ・ニュウマン エシカーニバル」を2027年1月2日(土)より開催いたします。本キャンペーンは、ただ「値引き」を…",
       "verified": true,
-      "collectedAt": "2026-12-01T10:24:01.630Z",
+      "collectedAt": "2026-12-02T17:15:35.239Z",
       "firstSeen": "2026-12-01"
     }
   ]
