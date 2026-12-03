@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:16:06.288Z",
+  "updatedAt": "2026-12-03T21:21:13.789Z",
   "events": [
     {
       "id": "ev-名-ララ-ィ-松坂屋名古屋店-pop-up-store-オープン日-2026年7月15日-2026-07-15-2026-12-31",
@@ -34,7 +34,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/19685/274/19685-274-4c67452ec39ad824c626c57fc9094851-1193x960.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "※会場イメージ 株式会社井田ラボラトリーズ（本部：東京都千代田区、代表取締役社長：井田 仁祥）のメイクアップブランド「キャンメイク」は、 2026年11月20日（金）に新宿マルイ 本館（東京都新宿区）に出店する「PLAZA TOKYO+ 新…",
       "verified": false,
-      "collectedAt": "2026-12-02T17:16:02.924Z",
+      "collectedAt": "2026-12-03T21:21:10.433Z",
       "firstSeen": "2026-11-19"
     },
     {
@@ -52,26 +52,8 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/107950/226/107950-226-61a060364daa3477c06857dfe886c75f-1080x1350.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社DONGRAMY PROJECTが展開する韓国コスメ・スキンケアブランド「ShionLe（ションリ）」は、アーティスト・宮川大聖さんとのタイアップ企画として、コラボセット「宮川大聖 ’S PICK」を販売いたします。 本セットをご購…",
       "verified": false,
-      "collectedAt": "2026-12-02T17:16:03.383Z",
+      "collectedAt": "2026-12-03T21:21:10.914Z",
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "ev-渋谷スクランブルスクエア-ショップ-レストラン-6階-q-2026-11-26-2026-12-02",
-      "title": "韓国発ナチュラルスキンケアブランド「ISOI」が11/26(木)より渋谷スクランブルスクエアでPOPUPイベントを開催！",
-      "brand": "Jayeonin Inc.",
-      "prefecture": "東京都",
-      "venue": "渋谷スクランブルスクエア ショップ＆レストラン 6階 +Q",
-      "lat": 35.69,
-      "lng": 139.69,
-      "startDate": "2026-11-26",
-      "endDate": "2026-12-02",
-      "url": "https://prtimes.jp/main/html/rd/p/000000006.000175792.html",
-      "source": "PR TIMES",
-      "image": "https://prcdn.freetls.fastly.net/release_image/175792/6/175792-6-0e692f2ff269861c75a99d36ca54c028-1380x920.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "株式会社ジャヨンイン（韓国ソウル特別区、代表取締役社長：イ・ジンミン）が展開する韓国発のナチュラルスキンケアブランド「ISOI（アイソイ）」は11月26日(木)から12月2日(水)まで、SHIBUYA BEAUTY JAM THE WEEK…",
-      "verified": false,
-      "collectedAt": "2026-12-02T17:15:08.332Z",
-      "firstSeen": "2026-11-18"
     },
     {
       "id": "ev-東京都-2026-11-26-2026-12-06",
@@ -88,7 +70,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/193747/4/193747-4-7b2e0ea90de47a59a3286e7c1bb08d65-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "韓国発のファッション・ライフスタイルプラットフォーム「W CONCEPT（ダブリューコンセプト）」は、2026年11月26日（木）より渋谷・MEDIA DEPARTMENT TOKYOにて開催中のPOPUP STORE『WONDERFUL …",
       "verified": false,
-      "collectedAt": "2026-12-02T17:14:55.954Z",
+      "collectedAt": "2026-12-03T21:20:09.259Z",
       "firstSeen": "2026-12-02"
     },
     {
@@ -106,7 +88,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/2319/852/2319-852-46049fc63ee10e00d10620754f87f3e1-1600x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "「Be Smile, Be Kawaii」をテーマに、キャラクターの限定アイテムを中心としたカワイイ推しグッズがいつ来てもALL390円で手に入るショップ「サンキューマート」（エルソニック株式会社）は、2026年11月27日（金）より、イオ…",
       "verified": false,
-      "collectedAt": "2026-12-01T10:24:25.286Z",
+      "collectedAt": "2026-12-03T21:21:13.482Z",
       "firstSeen": "2026-11-17"
     },
     {
@@ -124,7 +106,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/5126/550/5126-550-40e53aecd04b901c9543549780c3afbf-576x406.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社アイスタイル（代表取締役社長：遠藤 宗、以下 アイスタイル）は、本日2026年12月1日（火）12:00から12月3日（木）23:59まで、@cosmeの公式通販「@cosme SHOPPING」、@cosmeのフラッグシップショッ…",
       "verified": true,
-      "collectedAt": "2026-12-02T17:15:17.518Z",
+      "collectedAt": "2026-12-03T21:20:25.754Z",
       "firstSeen": "2026-12-01"
     },
     {
@@ -142,7 +124,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/54399/235/54399-235-3783cbe9b2b13fe531a86ec9a7942468-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "BRANDING PRODUCE COMPANYである株式会社Direct Tech（本社：東京都渋谷区、代表取締役社長：井上 信太郎、以下Direct Tech）は、メイクアップクリエイター“マリリン”との協働プロデュースコスメブランド『…",
       "verified": true,
-      "collectedAt": "2026-12-02T17:15:16.101Z",
+      "collectedAt": "2026-12-03T21:20:24.664Z",
       "firstSeen": "2026-11-14"
     },
     {
@@ -160,7 +142,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/3279/295/3279-295-7d741c31f18f9e42647a95711844bee9-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社ルミネ(本社：東京都渋谷区、代表取締役社長：表輝幸)が運営するルミネ・ニュウマンでは、夏と冬のバーゲンを進化させた「ルミネ・ニュウマン エシカーニバル」を2027年1月2日(土)より開催いたします。本キャンペーンは、ただ「値引き」を…",
       "verified": true,
-      "collectedAt": "2026-12-02T17:15:35.239Z",
+      "collectedAt": "2026-12-03T21:20:44.154Z",
       "firstSeen": "2026-12-01"
     }
   ]
