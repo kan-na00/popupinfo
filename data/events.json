@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:21:13.789Z",
+  "updatedAt": "2026-12-04T10:56:31.695Z",
   "events": [
     {
       "id": "ev-名-ララ-ィ-松坂屋名古屋店-pop-up-store-オープン日-2026年7月15日-2026-07-15-2026-12-31",
@@ -20,22 +20,22 @@
       "firstSeen": "2026-07-16"
     },
     {
-      "id": "ev-イメージ-株式会社井田ラボラトリーズ-2026-11-20-2026-12-03",
-      "title": "【キャンメイク】新宿マルイ 本館B1F「PLAZA TOKYO+ 新宿店」にかわいい！世界観がぎゅっと詰まった常設スペース「CANMAKE MARKET」が2026年11月20日（金）オープン！",
-      "brand": "株式会社 井田ラボラトリーズ",
+      "id": "ev-東京都-2026-11-06-2026-12-25",
+      "title": "共感型セレクトコスメショップ「ショップイン アトレ中野店」2026年12月9日（水）中野駅直結「アトレ中野」にオープン！「キャンメイク」フルラインナップコーナーを常設&オープン記念キャンペーンを実施",
+      "brand": "株式会社東京ドーム",
       "prefecture": "東京都",
-      "venue": "イメージ 株式会社井田ラボラトリーズ",
+      "venue": "東京都",
       "lat": 35.69,
       "lng": 139.69,
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-03",
-      "url": "https://prtimes.jp/main/html/rd/p/000000274.000019685.html",
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-25",
+      "url": "https://prtimes.jp/main/html/rd/p/000000532.000077656.html",
       "source": "PR TIMES",
-      "image": "https://prcdn.freetls.fastly.net/release_image/19685/274/19685-274-4c67452ec39ad824c626c57fc9094851-1193x960.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "※会場イメージ 株式会社井田ラボラトリーズ（本部：東京都千代田区、代表取締役社長：井田 仁祥）のメイクアップブランド「キャンメイク」は、 2026年11月20日（金）に新宿マルイ 本館（東京都新宿区）に出店する「PLAZA TOKYO+ 新…",
-      "verified": false,
-      "collectedAt": "2026-12-03T21:21:10.433Z",
-      "firstSeen": "2026-11-19"
+      "image": "https://prcdn.freetls.fastly.net/release_image/77656/532/77656-532-1400491386d44eef93df3284d6dc0cdf-3840x2160.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "2026年12月9日（水）に「ショップイン アトレ中野店」をオープンします。 shop inは、「Your Beauty Concierge ～いつもあなたのキレイのために～」をブランドコンセプトに、明日のキレイを描き続ける共感型セレクトコ…",
+      "verified": true,
+      "collectedAt": "2026-12-04T10:55:49.100Z",
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "ev-オンライン-shionle-qoo10公式ショップ-2026-11-20-2026-12-09",
@@ -52,7 +52,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/107950/226/107950-226-61a060364daa3477c06857dfe886c75f-1080x1350.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社DONGRAMY PROJECTが展開する韓国コスメ・スキンケアブランド「ShionLe（ションリ）」は、アーティスト・宮川大聖さんとのタイアップ企画として、コラボセット「宮川大聖 ’S PICK」を販売いたします。 本セットをご購…",
       "verified": false,
-      "collectedAt": "2026-12-03T21:21:10.914Z",
+      "collectedAt": "2026-12-04T10:56:30.401Z",
       "firstSeen": "2026-11-19"
     },
     {
@@ -70,7 +70,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/193747/4/193747-4-7b2e0ea90de47a59a3286e7c1bb08d65-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "韓国発のファッション・ライフスタイルプラットフォーム「W CONCEPT（ダブリューコンセプト）」は、2026年11月26日（木）より渋谷・MEDIA DEPARTMENT TOKYOにて開催中のPOPUP STORE『WONDERFUL …",
       "verified": false,
-      "collectedAt": "2026-12-03T21:20:09.259Z",
+      "collectedAt": "2026-12-04T10:55:31.833Z",
       "firstSeen": "2026-12-02"
     },
     {
@@ -92,24 +92,6 @@
       "firstSeen": "2026-11-17"
     },
     {
-      "id": "ev-cosme-store-及び-東京小町-シドニー-各店-2026-12-01-2026-12-03",
-      "title": "コスメ欲、年に一度の大解放！通販・店舗の大型イベント「@cosme BEAUTY DAY 2026」本日から開催！",
-      "brand": "株式会社アイスタイル",
-      "prefecture": "東京都",
-      "venue": "@cosme STORE」及び「東京小町」「シドニー」各店",
-      "lat": 35.69,
-      "lng": 139.69,
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-03",
-      "url": "https://prtimes.jp/main/html/rd/p/000000550.000005126.html",
-      "source": "PR TIMES",
-      "image": "https://prcdn.freetls.fastly.net/release_image/5126/550/5126-550-40e53aecd04b901c9543549780c3afbf-576x406.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "株式会社アイスタイル（代表取締役社長：遠藤 宗、以下 アイスタイル）は、本日2026年12月1日（火）12:00から12月3日（木）23:59まで、@cosmeの公式通販「@cosme SHOPPING」、@cosmeのフラッグシップショッ…",
-      "verified": true,
-      "collectedAt": "2026-12-03T21:20:25.754Z",
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "ev-東京都-2026-12-09-2026-12-15",
       "title": "ベースメイクブランド「vim BEAUTY（ヴィムビューティー）」が、@cosme TOKYOにて期間限定POPUPを開催！",
       "brand": "株式会社Direct Tech",
@@ -124,8 +106,26 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/54399/235/54399-235-3783cbe9b2b13fe531a86ec9a7942468-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "BRANDING PRODUCE COMPANYである株式会社Direct Tech（本社：東京都渋谷区、代表取締役社長：井上 信太郎、以下Direct Tech）は、メイクアップクリエイター“マリリン”との協働プロデュースコスメブランド『…",
       "verified": true,
-      "collectedAt": "2026-12-03T21:20:24.664Z",
+      "collectedAt": "2026-12-04T10:55:48.782Z",
       "firstSeen": "2026-11-14"
+    },
+    {
+      "id": "ev-東京都-2026-12-11-2026-12-26",
+      "title": "韓国NO.1*ダーマコスメブランド「AESTURA」ホリデー限定パッケージの世界観を楽しめるPOP UP STOREを渋谷ロフトで開催2026年12月11日（金）～12月26日（土）期間限定オープン",
+      "brand": "アモーレパシフィックジャパン株式会社",
+      "prefecture": "東京都",
+      "venue": "東京都",
+      "lat": 35.69,
+      "lng": 139.69,
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-26",
+      "url": "https://prtimes.jp/main/html/rd/p/000000050.000119328.html",
+      "source": "PR TIMES",
+      "image": "https://prcdn.freetls.fastly.net/release_image/119328/50/119328-50-b06c4bdb488bc1ddc02eb98d1a5955a0-754x422.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "アモーレパシフィックジャパン株式会社（所在地：東京都渋谷区）が展開する、韓国No.1*ダーマコスメブランド「AESTURA」は、2026年12月11日（金）から12月26日（土）までの期間、渋谷ロフト2階にてPOP UP STOREをオープ…",
+      "verified": true,
+      "collectedAt": "2026-12-04T10:56:28.159Z",
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "ev-ルミネ新宿-ルミネ1-2f-gallery1-コスメリゴランドストア-by-ilum-2026-12-26-2027-02-03",
@@ -142,7 +142,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/3279/295/3279-295-7d741c31f18f9e42647a95711844bee9-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社ルミネ(本社：東京都渋谷区、代表取締役社長：表輝幸)が運営するルミネ・ニュウマンでは、夏と冬のバーゲンを進化させた「ルミネ・ニュウマン エシカーニバル」を2027年1月2日(土)より開催いたします。本キャンペーンは、ただ「値引き」を…",
       "verified": true,
-      "collectedAt": "2026-12-03T21:20:44.154Z",
+      "collectedAt": "2026-12-04T10:56:03.818Z",
       "firstSeen": "2026-12-01"
     }
   ]
