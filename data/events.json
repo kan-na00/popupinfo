@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:57:48.452Z",
+  "updatedAt": "2026-12-29T04:08:49.913Z",
   "events": [
     {
       "id": "ev-名-ララ-ィ-松坂屋名古屋店-pop-up-store-オープン日-2026年7月15日-2026-07-15-2026-12-31",
@@ -34,8 +34,26 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/12773/511/12773-511-6ff1c3d27e14340567130935b2a6c9fd-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社サン・スマイル（本社：東京都港区、代表取締役社長：田中徳也）は、日本国内のオフライン 流通における総代理店を務める韓国発のスキンケアブランド「Dr.Reju-All（ドクターリジュオール）」のPOPUPイベントを2026年12月16…",
       "verified": false,
-      "collectedAt": "2026-12-28T01:57:18.226Z",
+      "collectedAt": "2026-12-29T04:08:42.392Z",
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "ev-大丸京都店1f特設スペース-2026-12-23-2027-02-02",
+      "title": "大丸京都店に期間限定「POP UP STORE」をオープン",
+      "brand": "株式会社ヒロソフィー",
+      "prefecture": "東京都",
+      "venue": "大丸京都店1F特設スペース",
+      "lat": 35.69,
+      "lng": 139.69,
+      "startDate": "2026-12-23",
+      "endDate": "2027-02-02",
+      "url": "https://prtimes.jp/main/html/rd/p/000000031.000108152.html",
+      "source": "PR TIMES",
+      "image": "https://prcdn.freetls.fastly.net/release_image/108152/31/108152-31-5e33da7986331f38a5346e16e1d1269e-2528x1686.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "株式会社ヒロソフィー（東京都港区、代表：古岡正成）は、2026年12月23日（水）から2027年2月2日（火）まで、大丸京都店1階特設スペース（西エスカレーター北東側）にて期間限定のポップアップストアを開催いたします。京都の中心に位置する文…",
+      "verified": false,
+      "collectedAt": "2026-12-29T04:08:47.325Z",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-ルミネ新宿-ルミネ1-2f-gallery1-コスメリゴランドストア-by-ilum-2026-12-26-2027-02-03",
@@ -52,8 +70,26 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/3279/295/3279-295-7d741c31f18f9e42647a95711844bee9-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "株式会社ルミネ(本社：東京都渋谷区、代表取締役社長：表輝幸)が運営するルミネ・ニュウマンでは、夏と冬のバーゲンを進化させた「ルミネ・ニュウマン エシカーニバル」を2027年1月2日(土)より開催いたします。本キャンペーンは、ただ「値引き」を…",
       "verified": true,
-      "collectedAt": "2026-12-28T01:57:22.736Z",
+      "collectedAt": "2026-12-29T04:08:14.786Z",
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "ev-東京都-2026-12-26-2027-01-05",
+      "title": "【MYTREX】阪急うめだ本店で年末年始のご褒美「セルフケア体験型 POPUP」開催",
+      "brand": "株式会社 創通メディカル",
+      "prefecture": "東京都",
+      "venue": "東京都",
+      "lat": 35.69,
+      "lng": 139.69,
+      "startDate": "2026-12-26",
+      "endDate": "2027-01-05",
+      "url": "https://prtimes.jp/main/html/rd/p/000000231.000047658.html",
+      "source": "PR TIMES",
+      "image": "https://prcdn.freetls.fastly.net/release_image/47658/231/47658-231-191e36f50bd885eb45559344bdaa47c8-1500x1000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "株式会社創通メディカル（本社：福岡県福岡市、代表取締役社長：薛 明鶴）が展開するテクノロ ジーブランド「MYTREX（マイトレックス）」は、2026年12月26日（土）から 2027年1月5日（火）まで、阪急うめだ本店2階「HANKYU B…",
+      "verified": false,
+      "collectedAt": "2026-12-29T04:08:48.281Z",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-を対象としたお買上げキャンペーンを同時開催-2026-12-28-2027-01-31",
@@ -70,8 +106,62 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/16854/258/16854-258-0dd701995890dfff6fdd2d9bded389b0-2942x2016.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "ｍｓｈ株式会社が展開するアイメイクブランド「ラブ・ライナー」は、株式会社ロフトが推進する環境配慮プロジェクト「ロフト グリーンプロジェクト」に賛同し、店頭企画およびキャンペーン企画を実施します。 2026年12月28日(月)～2027年1月…",
       "verified": false,
-      "collectedAt": "2026-12-28T01:56:57.436Z",
+      "collectedAt": "2026-12-29T04:07:56.140Z",
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-イメージ-株式会社井田ラボラトリーズ-2027-01-05-2027-01-17",
+      "title": "【キャンメイク】新宿マルイ 本館B1F「PLAZA TOKYO+ 新宿店」にてとびきりの“かわいい！”に出会えるPOPUP STOREを開催！2027年1月5日（火）～1月17日（日）",
+      "brand": "株式会社 井田ラボラトリーズ",
+      "prefecture": "東京都",
+      "venue": "イメージ 株式会社井田ラボラトリーズ",
+      "lat": 35.69,
+      "lng": 139.69,
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-17",
+      "url": "https://prtimes.jp/main/html/rd/p/000000280.000019685.html",
+      "source": "PR TIMES",
+      "image": "https://prcdn.freetls.fastly.net/release_image/19685/280/19685-280-912f38eb45470773b3970fac26cefb1b-1920x1300.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "※会場イメージ 株式会社井田ラボラトリーズ（本部：東京都千代田区、代表取締役社長：井田 仁祥）のメイクアップブランド「キャンメイク」は、 2027年1月5日（火）～1月17日（日）の期間、「PLAZA TOKYO+ 新宿店 (プラザ トーキ…",
+      "verified": false,
+      "collectedAt": "2026-12-29T04:08:39.089Z",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "ev-東京都-2027-01-08-2027-01-11",
+      "title": "＜SUQQU＞新商品「シグニチャー カラー アイズ e」をいち早く体験できるポップアップイベントを東京・表参道にて開催！",
+      "brand": "株式会社エキップ",
+      "prefecture": "東京都",
+      "venue": "東京都",
+      "lat": 35.69,
+      "lng": 139.69,
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-11",
+      "url": "https://prtimes.jp/main/html/rd/p/000000544.000014787.html",
+      "source": "PR TIMES",
+      "image": "https://prcdn.freetls.fastly.net/release_image/14787/544/14787-544-daf803e703da89c0fd88c931ef8f12cc-1857x1310.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "株式会社エキップ（本社：東京都品川区 代表：赤堀真之）が展開する化粧品ブランド「SUQQU（スック）」は、「シグニチャー カラー アイズ e」の発売を記念し、2027年1月8日(金)～1月11日(月・祝)の期間、東京・表参道にて新商品をいち…",
+      "verified": false,
+      "collectedAt": "2026-12-29T04:08:46.436Z",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "ev-千葉県-2027-01-08-2027-01-24",
+      "title": "伸ばすを楽しむダメージヘアケアブランド「anummy（アニュミー）」サロン発想のスペシャルケアを、自宅で簡単に！蓄積ダメージ髪を集中補修する水素ケアトリートメントを1月27日（水）より新発売",
+      "brand": "株式会社Rainmakers",
+      "prefecture": "千葉県",
+      "venue": "千葉県",
+      "lat": 35.61,
+      "lng": 140.12,
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-24",
+      "url": "https://prtimes.jp/main/html/rd/p/000000357.000084518.html",
+      "source": "PR TIMES",
+      "image": "https://prcdn.freetls.fastly.net/release_image/84518/357/84518-357-3bff3b7fc39a115fa4959828e304f9db-3900x2600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "伸ばすを楽しむダメージヘアケアブランド「anummy（アニュミー）」は、髪の蓄積ダメージを集中補修し、サロン帰りのような、なめらかなツヤ髪へ導くトリートメント「アニュミー 水素ケアトリートメント」を2027年1月27日（水）より全国発売いた…",
+      "verified": false,
+      "collectedAt": "2026-12-29T04:08:47.801Z",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-には21の美容関連企業が集結し-2027-02-07-2027-02-07",
@@ -88,7 +178,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/43191/138/43191-138-0274a82318702b5ccd65453f1c896b00-1398x660.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "「とことん真面目に、美容医療。」を掲げる聖心美容クリニックは、2027年2月7日（日）、広島コンベンションホールにて、美容好きのための体験型イベント「第2回 Beauty Circle by 聖心美容クリニック in 広島」を開催いたします…",
       "verified": true,
-      "collectedAt": "2026-12-28T01:57:05.564Z",
+      "collectedAt": "2026-12-29T04:08:05.666Z",
       "firstSeen": "2026-12-09"
     },
     {
@@ -106,7 +196,7 @@
       "image": "https://prcdn.freetls.fastly.net/release_image/158160/13/158160-13-7f921632be9ddecfb4278a8ead5f436d-1638x1580.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
       "description": "ヘア&メイクアップアーティストの小田切ヒロが代表を務めるNous株式会社は、2027年2月25日(木)から28日(日)の4日間、グラングリーン大阪にある新しい文化装置「VS.」（ヴイエス）にて、小田切ヒロが手がけるPOPUPイベント『THE…",
       "verified": true,
-      "collectedAt": "2026-12-28T01:57:39.671Z",
+      "collectedAt": "2026-12-29T04:08:31.253Z",
       "firstSeen": "2026-12-10"
     }
   ]
